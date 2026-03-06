@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Rogue Throne</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; background: #0D0F1A; color: #E0E0E0; line-height: 1.6; }
+    h1, h2, h3 { color: #C9A84C; }
+    a { color: #C9A84C; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #333; padding: 0.5rem 0.75rem; text-align: left; }
+    th { background: #1A1D2E; color: #C9A84C; }
+    hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+    ul { padding-left: 1.5rem; }
+    .back { margin-bottom: 1rem; }
+    .back a { color: #C9A84C; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to Rogue Throne</a></div>
+  <h1>Privacy Policy</h1>
+  <p><strong>Last Updated:</strong> March 2026<br>
+  <strong>Developer:</strong> Rogue Throne Games<br>
+  <strong>Contact:</strong> <a href="mailto:support@roguethrone.com">support@roguethrone.com</a></p>
+  <hr>
+
+  <h2>1. Information We Collect</h2>
+  <h3>Account Data</h3>
+  <ul>
+    <li>Email address (for authentication via Supabase Auth)</li>
+    <li>Username (chosen by the player)</li>
+    <li>Region preference (NA, EU, LATAM, APAC)</li>
+  </ul>
+  <h3>Gameplay Data</h3>
+  <ul>
+    <li>Match history, win/loss records, ranked progression</li>
+    <li>Deck compositions and card inventory</li>
+    <li>Campaign progress, mission completion, battle pass tier</li>
+    <li>Replay logs (retained for 30 days for anti-cheat)</li>
+  </ul>
+  <h3>Device &amp; Technical Data</h3>
+  <ul>
+    <li>Device type, OS version, app version</li>
+    <li>Language/locale preferences</li>
+    <li>Push notification token (if notifications enabled)</li>
+    <li>Crash logs and performance metrics (via PostHog)</li>
+  </ul>
+  <h3>Purchase Data</h3>
+  <ul>
+    <li>Transaction IDs (via RevenueCat, we do not store payment card details)</li>
+    <li>Purchase history and pack opening results</li>
+  </ul>
+
+  <h2>2. How We Use Your Data</h2>
+  <ul>
+    <li><strong>Provide the game service:</strong> matchmaking, ranked play, campaign progress, inventory</li>
+    <li><strong>Anti-cheat enforcement:</strong> replay log analysis, move validation</li>
+    <li><strong>Improve the game:</strong> analytics on feature usage, crash reporting, balance tuning</li>
+    <li><strong>Communication:</strong> push notifications (opt-in), seasonal announcements</li>
+    <li><strong>Legal compliance:</strong> pack odds disclosure, purchase records</li>
+  </ul>
+
+  <h2>3. Data Sharing</h2>
+  <p>We do <strong>not</strong> sell your personal data. We share data only with:</p>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Data Shared</th></tr>
+    <tr><td>Supabase</td><td>Authentication &amp; storage</td><td>Email, user ID</td></tr>
+    <tr><td>RevenueCat</td><td>In-app purchases</td><td>User ID, transaction data</td></tr>
+    <tr><td>PostHog</td><td>Analytics</td><td>Anonymized usage events</td></tr>
+    <tr><td>Expo</td><td>Push notifications</td><td>Device push token</td></tr>
+  </table>
+
+  <h2>4. Data Retention</h2>
+  <ul>
+    <li><strong>Account data:</strong> Retained while your account is active. Deleted within 30 days of account deletion request.</li>
+    <li><strong>Replay logs:</strong> Retained for 30 days, then automatically purged.</li>
+    <li><strong>Analytics data:</strong> Anonymized and aggregated after 90 days.</li>
+    <li><strong>Purchase records:</strong> Retained for legal/tax compliance (up to 7 years).</li>
+  </ul>
+
+  <h2>5. Children's Privacy</h2>
+  <p>Rogue Throne is rated 12+ (iOS) / E10+ (ESRB). We do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, contact us at <a href="mailto:support@roguethrone.com">support@roguethrone.com</a> and we will delete the account promptly.</p>
+
+  <h2>6. In-App Purchases</h2>
+  <ul>
+    <li>All gameplay-affecting cards are earnable through play. Paid content is cosmetic only.</li>
+    <li>Card pack odds are disclosed on every purchase screen as required by law.</li>
+    <li>Pity system guarantees: Epic card within 10 packs, Legendary within 50 packs.</li>
+    <li>Purchases are processed by Apple App Store or Google Play Store via RevenueCat. We do not handle payment card information directly.</li>
+  </ul>
+
+  <h2>7. Your Rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> your personal data (contact <a href="mailto:support@roguethrone.com">support@roguethrone.com</a>)</li>
+    <li><strong>Delete</strong> your account and associated data</li>
+    <li><strong>Export</strong> your data in a machine-readable format</li>
+    <li><strong>Opt out</strong> of push notifications (via device settings or in-app settings)</li>
+    <li><strong>Opt out</strong> of analytics tracking (contact support)</li>
+  </ul>
+  <p>For EU/EEA residents (GDPR), Brazilian residents (LGPD), and California residents (CCPA), additional rights apply under your local privacy laws.</p>
+
+  <h2>8. Security</h2>
+  <ul>
+    <li>Encrypted connections (TLS/HTTPS) for all data in transit</li>
+    <li>Server-authoritative game state to prevent client-side manipulation</li>
+    <li>Rate limiting on all real-time connections</li>
+    <li>Secure authentication via Supabase Auth with row-level security</li>
+  </ul>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this policy from time to time. We will notify you of material changes via in-app notification or email. Continued use of the app after changes constitutes acceptance.</p>
+
+  <h2>10. Contact</h2>
+  <p>For privacy questions or data requests:<br>
+  <strong>Email:</strong> <a href="mailto:support@roguethrone.com">support@roguethrone.com</a></p>
+</body>
+</html>
